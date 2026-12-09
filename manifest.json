@@ -1,6 +1,6 @@
 {
   "font_name": "PixelGame CN",
-  "version": "1.2",
+  "version": "1.3",
   "source": "Fusion Pixel Font 2026.11.10 (SIL OFL 1.1)",
   "charset": "ASCII 95 + CJK punctuation + GB2312 level-1 3755",
   "char_count": 3890,
@@ -76,7 +76,7 @@
       "index": "index_7x10.json",
       "ink_ratio_min": 0.0,
       "ink_ratio_max": 0.7571,
-      "ink_ratio_avg": 0.4947
+      "ink_ratio_avg": 0.4936
     }
   ]
 }
