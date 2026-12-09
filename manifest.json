@@ -1,0 +1,82 @@
+{
+  "font_name": "PixelGame CN",
+  "version": "1.1",
+  "source": "Fusion Pixel Font 2026.11.10 (SIL OFL 1.1)",
+  "charset": "ASCII 95 + CJK punctuation + GB2312 level-1 3755",
+  "char_count": 3890,
+  "order": "ASCII -> punctuation -> GB2312 level-1 (pinyin order)",
+  "specs": [
+    {
+      "name": "8x8",
+      "cell": [
+        8,
+        8
+      ],
+      "ascii_cell": [
+        4,
+        8
+      ],
+      "binary_bytes": 31120,
+      "atlas": "atlas_8x8.png",
+      "bdf": "font_8x8.bdf",
+      "index": "index_8x8.json",
+      "ink_ratio_min": 0.0,
+      "ink_ratio_max": 0.6406,
+      "ink_ratio_avg": 0.4115
+    },
+    {
+      "name": "10x10",
+      "cell": [
+        10,
+        10
+      ],
+      "ascii_cell": [
+        5,
+        10
+      ],
+      "binary_bytes": 76760,
+      "atlas": "atlas_10x10.png",
+      "bdf": "font_10x10.bdf",
+      "index": "index_10x10.json",
+      "ink_ratio_min": 0.0,
+      "ink_ratio_max": 0.6,
+      "ink_ratio_avg": 0.3934
+    },
+    {
+      "name": "12x12",
+      "cell": [
+        12,
+        12
+      ],
+      "ascii_cell": [
+        6,
+        12
+      ],
+      "binary_bytes": 92112,
+      "atlas": "atlas_12x12.png",
+      "bdf": "font_12x12.bdf",
+      "index": "index_12x12.json",
+      "ink_ratio_min": 0.0,
+      "ink_ratio_max": 0.5556,
+      "ink_ratio_avg": 0.3519
+    },
+    {
+      "name": "7x10",
+      "cell": [
+        7,
+        10
+      ],
+      "ascii_cell": [
+        4,
+        10
+      ],
+      "binary_bytes": 38900,
+      "atlas": "atlas_7x10.png",
+      "bdf": "font_7x10.bdf",
+      "index": "index_7x10.json",
+      "ink_ratio_min": 0.0,
+      "ink_ratio_max": 0.7571,
+      "ink_ratio_avg": 0.4947
+    }
+  ]
+}
