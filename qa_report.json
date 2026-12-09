@@ -4,13 +4,13 @@
     "glyphs": 3890,
     "cjk_effective_region": 49,
     "ink_ratio_min": 0.0816,
-    "ink_ratio_avg": 0.5496,
-    "ink_ratio_max": 0.8367,
+    "ink_ratio_avg": 0.5455,
+    "ink_ratio_max": 0.7755,
     "too_sparse": 0,
-    "too_dense": 44,
+    "too_dense": 16,
     "fragmented_over8": 141,
     "sparse_sample": "",
-    "dense_sample": "膊稠醋蹿囤翻脯国瑚蝴糊脚踞爵眶捆狸理瞒眠瞄囊鹏脾"
+    "dense_sample": "囤脯国脚踞爵瞒瞄圃圈酮瞳匣酉圆瞩"
   },
   {
     "spec": "10x10",
@@ -43,11 +43,11 @@
     "glyphs": 3890,
     "cjk_effective_region": 63,
     "ink_ratio_min": 0.0794,
-    "ink_ratio_avg": 0.562,
+    "ink_ratio_avg": 0.5619,
     "ink_ratio_max": 0.8413,
     "too_sparse": 1,
     "too_dense": 85,
-    "fragmented_over8": 189,
+    "fragmented_over8": 191,
     "sparse_sample": "－",
     "dense_sample": "鄙鞭膘播膊蹭嘲酬稠绸橱触捶醋撮蹬瞪碉雕睹翻脯固罐"
   }
