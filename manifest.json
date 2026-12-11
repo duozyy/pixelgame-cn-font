@@ -1,6 +1,6 @@
 {
   "font_name": "PixelGame CN",
-  "version": "1.5",
+  "version": "1.6",
   "source": "Fusion Pixel Font 2026.11.10 (SIL OFL 1.1)",
   "charset": "ASCII 95 + CJK punctuation + GB2312 level-1 3755",
   "char_count": 3890,
@@ -61,22 +61,22 @@
       "ink_ratio_avg": 0.3519
     },
     {
-      "name": "7x10",
+      "name": "8x12",
       "cell": [
-        7,
-        10
+        8,
+        12
       ],
       "ascii_cell": [
         4,
-        10
+        12
       ],
-      "binary_bytes": 38900,
-      "atlas": "atlas_7x10.png",
-      "bdf": "font_7x10.bdf",
-      "index": "index_7x10.json",
+      "binary_bytes": 46680,
+      "atlas": "atlas_8x12.png",
+      "bdf": "font_8x12.bdf",
+      "index": "index_8x12.json",
       "ink_ratio_min": 0.0,
-      "ink_ratio_max": 0.7429,
-      "ink_ratio_avg": 0.4677
+      "ink_ratio_max": 0.7292,
+      "ink_ratio_avg": 0.4592
     }
   ]
 }
