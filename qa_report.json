@@ -43,12 +43,12 @@
     "glyphs": 3890,
     "cjk_effective_region": 88,
     "ink_ratio_min": 0.0682,
-    "ink_ratio_avg": 0.5126,
+    "ink_ratio_avg": 0.5113,
     "ink_ratio_max": 0.7955,
     "too_sparse": 2,
-    "too_dense": 21,
-    "fragmented_over8": 483,
+    "too_dense": 20,
+    "fragmented_over8": 509,
     "sparse_sample": "，－",
-    "dense_sample": "嘲酬雕翻脯哪棚硼鹏瓢圃圈瓤删酮腥醒臃隅瞩赚"
+    "dense_sample": "嘲酬雕翻脯哪棚硼鹏瓢圃圈瓤删酮腥醒臃隅瞩"
   }
 ]
